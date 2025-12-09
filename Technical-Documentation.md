@@ -36,3 +36,6 @@ class ExampleScene(Scene, EventListener):
             self._panel.update()
             self._panel.render()
             self._window.update()
+```
+
+For a detailed look at the noise generation logic, which is fairly extensive, see the [noise.py](https://github.com/victorlbauer/Geonoise/blob/main/src/scenes/multivector_field/noise.py) module.
